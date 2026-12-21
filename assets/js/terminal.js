@@ -15,14 +15,16 @@ const COMMANDS = {
   whoami: {
     about: 'the short version',
     run: () => [
-      '<span class="acc">Shaurya Upadhyay</span> — AI engineer in the making · CS @ Manipal University Jaipur',
+      '<span class="acc">Shaurya Upadhyay</span> — AI Engineer Intern at Astrivya AI · CS @ Manipal University Jaipur',
       'B.Tech CSE · CGPA 8.12/10 · class of 2029 · Pune / Jaipur, India',
-      'I build AI agents, RAG systems and the backend that ships them. <span class="p">Open to AI/ML, SWE &amp; SDE roles.</span>',
+      'I build AI agents, RAG systems and the backend that ships them. <span class="p">Open to AI/ML, Research Engineering and Software Engineering Internships · Summer 2027.</span>',
     ],
   },
   projects: {
-    about: 'six builds with results',
+    about: 'selected projects',
     run: () => [
+      '<span class="gold">Scout</span>          local job tracker · eligibility checks separate from skill fit · Python, SQLite, JavaScript',
+      `<span class="gold">Avsarathi.ai</span>   credit scheme matching on WhatsApp · ${link('https://github.com/BEAST04289/Avsarathi.ai', 'repo')}`,
       `<span class="gold">Sarthi Kalyan</span>  multi-agent RAG assistant, 750+ schemes · Top 100/1,400+ XPRIZE · ${link('https://github.com/BEAST04289/SchemeBot', 'repo')}`,
       `<span class="gold">iWebify</span>        9-stage LLM app compiler with targeted repair · ${link('https://github.com/BEAST04289/iWEBIFY', 'repo')}`,
       `<span class="gold">Sentinel</span>       RAG agent for SEC filings · rank 14/2,200+ IIT Madras · ${link('https://github.com/BEAST04289/Sentinel', 'repo')}`,
@@ -40,7 +42,7 @@ const COMMANDS = {
       '<span class="gold">#14 / 2,200+</span>     IIT Madras Synaptix Frontier AI Hackathon (top 1%)',
       '<span class="gold">$5,000</span>           Solana Foundation security audit subsidy',
       '<span class="gold">2 merged PRs</span>     OWASP OpenCRE (#837, #993)',
-      '<span class="gold">Top 10 / 232</span>     100x School × Superteam India ($450)',
+      '<span class="gold">Prize Winner</span>     100x School × Superteam India Solana Hackathon ($450)',
       '<span class="gold">#65 / 2,055</span>      OpenCode\'25 · plus CraftNCode National Finalist, WikiTech Top 100, MUJ Excellence Award',
     ],
   },
@@ -56,8 +58,9 @@ const COMMANDS = {
   experience: {
     about: 'where I have worked',
     run: () => [
+      `<span class="acc">AI Engineer Intern</span> · Astrivya AI · Dec 2026 – present · ${link('https://github.com/Astrivya/memnoth/pull/48','Memnoth&nbsp;PR&nbsp;#48')} · Rust regression tests`,
       '<span class="acc">Data Analyst Intern</span> · Bluestock Fintech · Jul – Sep 2026 — #1 of 28,017; 40-fund analytics platform',
-      '<span class="acc">Open Source</span> · OWASP OpenCRE · Mar – Jul 2026 — 2 merged PRs (crash fix, CodeQL open redirect)',
+      '<span class="acc">Open Source</span> · OWASP OpenCRE · Mar – Aug 2026 — 2 merged PRs (crash fix, CodeQL open redirect)',
       '<span class="acc">Cohort member</span> · Wikimedia WikiTech · Jan 2026 – present — top 100 nationally',
     ],
   },
