@@ -268,6 +268,21 @@ function buildScenes(gsap, ScrollTrigger, SplitText, field) {
       return;
     }
     const from = +el.dataset.countFrom, to = +el.dataset.countTo, prefix = el.dataset.prefix ?? '';
+    if (el.hasAttribute('data-sequential')) {
+      // Show every integer, even if the browser drops frames during a fast scroll.
+      const count = () => {
+        let value = from;
+        el.textContent = prefix + value;
+        const next = () => {
+          if (!el.isConnected || value >= to) return;
+          el.textContent = prefix + (++value);
+          if (value < to) gsap.delayedCall(0.2, next);
+        };
+        gsap.delayedCall(delay + 0.2, next);
+      };
+      ScrollTrigger.create({ trigger: el, start: 'top 88%', once: true, onEnter: count });
+      return;
+    }
     const o = { v: from };
     const render = () => { el.textContent = prefix + Math.round(o.v).toLocaleString('en-US'); };
     render();
