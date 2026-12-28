@@ -41,7 +41,7 @@ const COMMANDS = {
       '<span class="gold">Top 100 / 1,400+</span> XPRIZE Build with Gemini 2026 (top 7%)',
       '<span class="gold">#14 / 2,200+</span>     IIT Madras Synaptix Frontier AI Hackathon (top 1%)',
       '<span class="gold">$5,000</span>           Solana Foundation security audit subsidy',
-      '<span class="gold">2 merged PRs</span>     OWASP OpenCRE (#837, #993)',
+      '<span class="gold">8 contributions</span>   6 merged at Astrivya AI · 2 in OWASP OpenCRE',
       '<span class="gold">Prize Winner</span>     100x School × Superteam India Solana Hackathon ($450)',
       '<span class="gold">#65 / 2,055</span>      OpenCode\'25 · plus CraftNCode National Finalist, WikiTech Top 100, MUJ Excellence Award',
     ],
@@ -58,7 +58,7 @@ const COMMANDS = {
   experience: {
     about: 'where I have worked',
     run: () => [
-      `<span class="acc">AI Engineer Intern</span> · Astrivya AI · Dec 2026 – present · ${link('https://github.com/Astrivya/memnoth/pull/48','Memnoth&nbsp;PR&nbsp;#48')} · Rust regression tests`,
+      '<span class="acc">AI Engineer Intern</span> · Astrivya AI · Dec 2026 – present · Developer tools, backend services and automated testing for AI agents',
       '<span class="acc">Data Analyst Intern</span> · Bluestock Fintech · Jul – Sep 2026 — #1 of 28,017; 40-fund analytics platform',
       '<span class="acc">Open Source</span> · OWASP OpenCRE · Mar – Aug 2026 — 2 merged PRs (crash fix, CodeQL open redirect)',
       '<span class="acc">Cohort member</span> · Wikimedia WikiTech · Jan 2026 – present — top 100 nationally',
